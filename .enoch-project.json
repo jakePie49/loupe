@@ -1,0 +1,11 @@
+{
+  "name": "loupe",
+  "display_name": "Loupe",
+  "description": "AI field intelligence app for flipping — photo to identification, valuation, and sell strategy",
+  "type": "external",
+  "platform": "iPad",
+  "github_repo": null,
+  "enoch_governed": true,
+  "created": "2026-03-23",
+  "status": "scaffolding"
+}
